@@ -10,6 +10,13 @@ pub const TWITCH_URL: &str = "https://www.twitch.tv/chiochompi";
 pub const TWITTER_URL: &str = "https://twitter.com/ChioChompi";
 pub const INSTAGRAM_URL: &str = "https://www.instagram.com/chio_chompi/";
 
+pub const CATEGORIES: &[&str] = &[
+    "All",
+    "Horror & Thrillers",
+    "Zelda & Action",
+    "Art & Cozy",
+];
+
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct VideoEntry {
     pub id: u32,
@@ -183,6 +190,26 @@ pub fn dino_prompt(seed: u32) -> &'static str {
     PROMPTS[(seed as usize) % PROMPTS.len()]
 }
 
+/// Returns the category filter list as a JSON array.
+pub fn categories_json() -> String {
+    let rows: Vec<String> = CATEGORIES
+        .iter()
+        .map(|c| format!("\"{}\"", esc(c)))
+        .collect();
+    format!("[{}]", rows.join(","))
+}
+
+/// Maps viewport width in CSS pixels to a responsive screen tier.
+pub fn viewport_tier(width: u32) -> &'static str {
+    match width {
+        0..=379 => "xs",
+        380..=767 => "mobile",
+        768..=1023 => "tablet",
+        1024..=1599 => "desktop",
+        _ => "ultrawide",
+    }
+}
+
 /// Returns channel and social metadata as JSON.
 pub fn channel_meta_json() -> String {
     format!(
@@ -263,5 +290,16 @@ mod tests {
         assert!(CHANNEL_URL.starts_with("https://youtube.com/@chiochompi"));
         assert!(TWITCH_URL.contains("twitch.tv/chiochompi"));
         assert!(TWITTER_URL.contains("twitter.com/ChioChompi"));
+    }
+
+    #[test]
+    fn categories_and_viewport_tiers_work() {
+        let cats = categories_json();
+        assert!(cats.starts_with('[') && cats.contains("Horror & Thrillers"));
+        assert_eq!(viewport_tier(320), "xs");
+        assert_eq!(viewport_tier(390), "mobile");
+        assert_eq!(viewport_tier(768), "tablet");
+        assert_eq!(viewport_tier(1440), "desktop");
+        assert_eq!(viewport_tier(2560), "ultrawide");
     }
 }
