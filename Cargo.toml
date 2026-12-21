@@ -1,0 +1,8 @@
+[workspace]
+members = ["crates/chiochompi-core", "crates/chiochompi-wasm"]
+resolver = "2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1

@@ -1,0 +1,16 @@
+[package]
+name = "chiochompi-wasm"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "WebAssembly bindings for the @chiochompi creator landing page"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+chiochompi-core = { path = "../chiochompi-core" }
+wasm-bindgen = "0.2"
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false
