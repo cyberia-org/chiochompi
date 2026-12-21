@@ -10,12 +10,7 @@ pub const TWITCH_URL: &str = "https://www.twitch.tv/chiochompi";
 pub const TWITTER_URL: &str = "https://twitter.com/ChioChompi";
 pub const INSTAGRAM_URL: &str = "https://www.instagram.com/chio_chompi/";
 
-pub const CATEGORIES: &[&str] = &[
-    "All",
-    "Horror & Thrillers",
-    "Zelda & Action",
-    "Art & Cozy",
-];
+pub const CATEGORIES: &[&str] = &["All", "Horror & Thrillers", "Zelda & Action", "Art & Cozy"];
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct VideoEntry {
