@@ -76,3 +76,36 @@ Post-Architecture equations (Boehm et al., 2000): `E = 2.94 · K^E_exp · EAF`, 
 | COCOMO II.2000 AI-Tools (3.13 mo, full 2 laptops) | $24 / 2,043 | $82 / 6,962 | **$106** | **9,005** | **139x** | **62x** | 98.38% |
 | COCOMO II.2000 Classical (3.98 mo, full 2 laptops) | $24 / 2,043 | $104 / 8,842 | **$128** | **10,886** | **115x** | **51x** | 98.04% |
 | Full 100% CapEx Upper Bound (6.8% of $941 / 80,000 INR) | $24 / 2,043 | $64 / 5,449 | **$88** | **7,492** | **167x** | **74x** | 98.65% |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **2** attributed AI session(s) and enriched via `gh` for `cyberia-org/chiochompi`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/chiochompi`](https://github.com/cyberia-org/chiochompi) (Public, `109 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **2** |
+| **Deduplicated Brain Data** | **1.04 MB** (`1,062.4 KB`) |
+| **Raw Brain On-Disk Footprint** | 1.34 MB (`1,369.7 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **17,412** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `1.09 KB/SLOC` (`17.9 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `9.75x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$6,619** (`5,62,642 INR`, `0.59 PM`) |
+| **Brain-Weighted Pro LLM Allocation (1.22% share)** | **$4** (`366 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 152.3 KB | 0.15 MB | 14.3% |
+| Steps, Tasks & Messages | 95.9 KB | 0.09 MB | 9.0% |
+| Scratch Scripts (`scratch/`) | 120.5 KB | 0.12 MB | 11.3% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 693.7 KB | 0.68 MB | 65.3% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
